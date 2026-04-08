@@ -1,0 +1,12 @@
+/vendor/
+.phpunit.result.cache
+/.phpunit.cache
+/.idea/
+/output/
+/output_verify/
+# Runtime data (uploads + exports); directory layout kept via .gitkeep
+/var/cache/*
+/var/input/*
+!/var/input/.gitkeep
+/var/output/*
+!/var/output/.gitkeep

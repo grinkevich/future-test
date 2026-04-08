@@ -1,0 +1,37 @@
+{
+    "name": "stan/test",
+    "description": "CLI CSV processing tool — third-party device exports to normalized CSV",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": "^8.4",
+        "league/csv": "^9.27",
+        "nategood/commando": "^1.0",
+        "monolog/monolog": "^3.0",
+        "psr/log": "^3.0",
+      "ext-intl": "*",
+      "ext-mbstring": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Stan\\Test\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Stan\\Test\\Tests\\": "tests/"
+        }
+    },
+    "bin": [
+        "bin/process"
+    ],
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
